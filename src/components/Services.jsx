@@ -3,31 +3,37 @@ const services = [
     title: "City to City Transport",
     description:
       "We provide reliable and comfortable bus services connecting major cities and towns, ensuring passengers travel safely and on time.",
-    image: "/Images/bus1.jpeg",
+    image: "/Images/bus6.jpeg",
   },
   {
     title: "Daily Commuter Services",
     description:
       "Our buses operate daily routes designed for commuters, offering convenient and affordable transport for work, school, and personal travel.",
-    image: "/Images/bus2.jpeg",
+    image: "/Images/bus7.jpeg",
   },
   {
     title: "Comfortable Long Distance Travel",
     description:
       "We offer modern buses equipped with comfortable seating and spacious interiors for enjoyable long-distance journeys.",
-    image: "/Images/bus4.jpeg",
+    image: "/Images/bus8.jpeg",
   },
   {
     title: "Group & Private Transport",
     description:
       "Promise Bus provides private bus hire services for schools, organizations, tours, and special events.",
-    image: "/Images/bus1.jpeg",
+    image: "/Images/bus9.jpeg",
   },
   {
     title: "Safe & Professional Drivers",
     description:
       "Our drivers are experienced professionals committed to safety, punctuality, and providing the best travel experience.",
-    image: "/Images/bus2.jpeg",
+    image: "/Images/bus5.jpeg",
+  },
+  {
+    title: "Extensive Travel Routes",
+    description:
+      "We offer reliable transport services across major towns and cities in Kenya including Mombasa, Malindi, Nairobi, Isinya, Naivasha, Nakuru, Kisumu, Kisiani, Luanda, Buyangu, Yala, Kodiaga, Rangala, Ugunja, Sega, Bumala, Matayos, Busia, Butula, Ogalo, Eldoret, Webuye, Bungoma, Malaba, Misikhu, Kamukuywa, Kimilili, Chwele, Lwakhakha, Kitale, Kapenguria, Lodwar, Kakuma, and Lokichogio.",
+    image: "/Images/bus10.jpeg",
   },
 ];
 
